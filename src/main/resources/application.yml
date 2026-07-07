@@ -1,0 +1,53 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://db.ounyhhrzhkkuuovluoxr.supabase.co:5432/postgres
+    username: postgres
+    password: ${SUPABASE_DB_PASSWORD:changeme}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME:noreply@eventsphere.com}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:eventsphere-super-secret-jwt-key-2024-minimum-256-bits-long}
+    expiration: 86400000
+    refresh-expiration: 604800000
+  upload:
+    dir: ${UPLOAD_DIR:./uploads}
+  supabase:
+    url: https://ounyhhrzhkkuuovluoxr.supabase.co
+    anon-key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im91bnloaHJ6aGtrdXVvdmx1b3hyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM0MjkxNTIsImV4cCI6MjA5OTAwNTE1Mn0.uLk96D42E-lpAW56oRjuy8E6nHwIJ8ti_XeJQ-9aFNE
+    service-role-key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im91bnloaHJ6aGtrdXVvdmx1b3hyIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4MzQyOTE1MiwiZXhwIjoyMDk5MDA1MTUyfQ.wKlM15Mu23VqNYxGJSTzycLBo23UIRs4mk5u-LA192U
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

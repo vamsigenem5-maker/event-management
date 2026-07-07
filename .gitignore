@@ -1,0 +1,129 @@
+# ===========================
+# Java / Maven
+# ===========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ===========================
+# IDE - IntelliJ IDEA
+# ===========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# ===========================
+# IDE - Eclipse
+# ===========================
+.classpath
+.project
+.settings/
+bin/
+*.launch
+
+# ===========================
+# IDE - VS Code
+# ===========================
+.vscode/
+*.code-workspace
+
+# ===========================
+# IDE - NetBeans
+# ===========================
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ===========================
+# OS Generated
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Environment & Secrets
+# ===========================
+.env
+*.env.local
+*.env.development
+*.env.production
+*.env.test
+*.env.*.local
+application-secret.yml
+application-secret.properties
+
+# ===========================
+# Node.js / NPM (frontend)
+# ===========================
+node_modules/
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.yarn-integrity
+.npm
+
+# ===========================
+# Build / Dist (frontend)
+# ===========================
+dist/
+build/
+.cache/
+
+# ===========================
+# Uploads / User Files
+# ===========================
+uploads/
+/uploads/**
+!uploads/.gitkeep
+
+# ===========================
+# Logs
+# ===========================
+logs/
+*.log
+spring.log
+
+# ===========================
+# Docker
+# ===========================
+.dockerignore
+
+# ===========================
+# Testing
+# ===========================
+*.exec
+coverage/
+test-results/
+surefire-reports/
+
+# ===========================
+# Misc
+# ===========================
+*.bak
+*.tmp
+*.swp
+*~
